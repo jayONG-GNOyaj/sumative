@@ -1,0 +1,181 @@
+body {
+    margin:0;
+    background-color: skyblue;
+    font-family:"Roboto Condensed", sans-serif;
+}
+.navigatemold {
+    background-color: white;
+    height: 75px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.navigatemold ul {
+    display: flex;
+    align-items: center;     
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 20px;
+}
+ul li{
+  margin: 0;
+}
+.logo {
+    height: 60px;            
+    width: auto;             
+    display: block;
+}
+.cover{
+  background-image:url("background.png");
+  background-size: cover;
+  background-position:center;
+}
+#cont1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/*ditarik dari internet untuk mereplikasi site nyata*/
+.scrollingtextthing {
+  color: white;
+  overflow: hidden;
+  white-space: nowrap;
+  width: 100%;
+  padding: 10px 0;
+}
+.scrollchild {
+  display: inline-block;
+  animation:scroll-left 20s linear infinite;
+}
+.scrollchild span {
+  display:inline-block;
+  padding-right: 50px;
+}
+@keyframes scroll-left {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+.scrollingtextthing:hover .scrollchild {
+  animation-play-state: paused;
+}
+/*DITArik Dair Internet*/
+.selectproductcat {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    grid-template-rows: auto auto; 
+    gap: 40px; 
+    padding: 20px;
+}
+.selectproductcat div {
+    display: flex;
+    flex-direction:column;
+    justify-items: center;
+    align-items:center;
+    background: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    min-height: 300px;
+}
+.selectproductcat img {
+    width: 100%;
+    height: auto;
+}
+.selectproductcat button{
+  border-style: none;
+  border-radius: 7%;
+  width: 50%;
+  background: yellow;
+}
+.selectproductcat button a{
+  font-size: 32px;
+  font-weight: bold;
+  font-family: "Figtree", sans-serif;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+.buylunchly {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr; 
+    grid-template-rows: auto auto; 
+    gap: 40px; 
+    padding: 20px;
+}
+
+.buylunchly div {
+    background: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+.buylunchly img {
+    width: 100%;
+    height: auto;
+}
+.navselect {
+  position:relative;
+}
+.navselectappear{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: white;
+    min-width: 160px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 4px;
+    z-index: 100;
+}
+.navselectappear a{
+    display: block;
+    padding: 12px 16px;
+    color: black;
+    text-decoration: none;
+}
+.navselectappear a:hover{
+    background-color: #f1f1f1;
+}
+.navselect:hover .navselectappear{
+    display:block;
+}
+ .registercard {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 300px;
+    margin: 50px auto;
+        }
+.registercard input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+        }
+.registercard button {
+    font-family: "Rammetto One", sans-serif;
+    width: 100%;
+    padding: 10px;
+    color: white;
+    background: red;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin: 2px;
+        }
+.registerbutn {
+    display: inline-block;
+    padding: 14px 40px;
+    background: white;
+    color: red;
+    font-weight: bold;
+    font-family: "Rammetto One", sans-serif;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 18px;
+}
